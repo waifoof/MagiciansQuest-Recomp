@@ -192,6 +192,10 @@ build/linux-release/game/MagiciansQuest "path/to/your/dump.nds" --cpu-speed 1
 The recompiled C goes to `build/` and is never committed. Run `python tools/check_no_game_data.py --install-hook` before
 your first commit.
 
+## Support
+
+If you'd like to support my work, you can [buy me a coffee on Ko-fi](https://ko-fi.com/waifoof). It's completely optional: everything here stays free.
+
 ## Legal
 
 Magician's Quest: Mysterious Times is © Konami. This project is not affiliated with or endorsed by Konami or Nintendo.
